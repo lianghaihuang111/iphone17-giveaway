@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>海外活动 | 注册送苹果17 - 限时狂欢</title>
+    <!-- 引入 Google Fonts 提升海外风格 -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 (免费图标库) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #f0f4fa 0%, #e6ecf3 100%);
+            font-family: 'Inter', sans-serif;
+            color: #1e2a3e;
+            line-height: 1.5;
+            padding: 2rem 1.5rem;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        /* 主视觉卡片 */
+        .hero {
+            background: linear-gradient(135deg, #0b2b3b, #1a4c6e);
+            border-radius: 2.5rem;
+            padding: 2rem 2rem 2.5rem;
+            margin-bottom: 3rem;
+            box-shadow: 0 25px 40px -12px rgba(0,0,0,0.25);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "🍎";
+            font-size: 22rem;
+            opacity: 0.08;
+            position: absolute;
+            bottom: -50px;
+            right: -30px;
+            pointer-events: none;
+            font-family: monospace;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255,215,0,0.85);
+            color: #1e2a3e;
+            font-weight: 700;
+            font-size: 0.85rem;
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            letter-spacing: 0.5px;
+            margin-bottom: 1.5rem;
+            backdrop-filter: blur(2px);
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        .hero h1 span {
+            background: linear-gradient(120deg, #FFD966, #FFB347);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            display: inline-block;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .countdown {
+            display: flex;
+            gap: 1.2rem;
+            flex-wrap: wrap;
+            align-items: center;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(12px);
+            border-radius: 80px;
+            padding: 0.8rem 1.8rem;
+            width: fit-content;
+        }
+
+        .countdown-item {
+            text-align: center;
+        }
+
+        .countdown-number {
+            font-size: 2rem;
+            font-weight: 800;
+            line-height: 1;
+            background: white;
+            color: #1a4c6e;
+            padding: 0.2rem 0.6rem;
+            border-radius: 20px;
+            min-width: 70px;
+            display: inline-block;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .countdown-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 0.3rem;
+            font-weight: 500;
+        }
+
+        /* 双栏布局 */
+        .grid-2col {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        @media (max-width: 850px) {
+            .grid-2col {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+        }
+
+        /* 卡片通用样式 */
+        .card {
+            background: white;
+            border-radius: 2rem;
+            padding: 2rem;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s ease, box-shadow 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 25px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h2 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .card h2 i {
+            color: #f39c12;
+        }
+
+        .subhead {
+            color: #5b6f82;
+            border-left: 4px solid #f39c12;
+            padding-left: 1rem;
+            margin-bottom: 1.8rem;
+            font-weight: 500;
+        }
+
+        /* 表单 */
+        .form-group {
+            margin-bottom: 1.4rem;
+        }
+
+        label {
+            font-weight: 600;
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #1e2a3e;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 0.9rem 1.2rem;
+            border: 1px solid #cfdfed;
+            border-radius: 1.5rem;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: all 0.2s;
+            background: #fefefe;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #f39c12;
+            box-shadow: 0 0 0 3px rgba(243,156,18,0.2);
+        }
+
+        .btn {
+            background: linear-gradient(95deg, #f7b42c, #fc575e);
+            border: none;
+            color: white;
+            font-weight: 700;
+            padding: 0.9rem 1.8rem;
+            font-size: 1.1rem;
+            border-radius: 3rem;
+            cursor: pointer;
+            width: 100%;
+            transition: 0.2s;
+            box-shadow: 0 8px 18px rgba(252,87,94,0.3);
+            font-family: inherit;
+        }
+
+        .btn:hover {
+            transform: scale(0.98);
+            background: linear-gradient(95deg, #f5a623, #fc454e);
+            box-shadow: 0 4px 12px rgba(252,87,94,0.4);
+        }
+
+        .success-msg {
+            background: #e3f7ec;
+            border-radius: 1rem;
+            padding: 0.8rem;
+            margin-top: 1rem;
+            color: #1e7b48;
+            font-weight: 500;
+            text-align: center;
+            display: none;
+        }
+
+        .error-msg {
+            background: #ffe6e5;
+            border-radius: 1rem;
+            padding: 0.8rem;
+            margin-top: 1rem;
+            color: #c7362b;
+            font-weight: 500;
+            text-align: center;
+            display: none;
+        }
+
+        /* 评论区域 */
+        .comment-section {
+            margin-top: 1.2rem;
+        }
+
+        .comment-list {
+            max-height: 380px;
+            overflow-y: auto;
+            margin: 1.5rem 0 1rem;
+            padding-right: 0.5rem;
+        }
+
+        .single-comment {
+            background: #f8fafd;
+            border-radius: 1.2rem;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border: 1px solid #e9edf2;
+            transition: 0.1s;
+        }
+
+        .comment-name {
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 0.5rem;
+        }
+
+        .comment-name i {
+            color: #f7b42c;
+        }
+
+        .comment-text {
+            color: #2c3e4e;
+            margin: 0.5rem 0 0.3rem;
+            word-break: break-word;
+        }
+
+        .comment-date {
+            font-size: 0.7rem;
+            color: #8ca3b9;
+        }
+
+        .no-comments {
+            text-align: center;
+            color: #95a9bc;
+            padding: 2rem;
+            font-style: italic;
+        }
+
+        .comment-input-group {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .comment-input-group input {
+            flex: 2;
+        }
+
+        .comment-input-group button {
+            flex: 1;
+            background: #1e2a3e;
+            box-shadow: none;
+            margin: 0;
+        }
+
+        .comment-input-group button:hover {
+            background: #0f1a26;
+        }
+
+        hr {
+            margin: 1rem 0;
+            border-color: #eef2f7;
+        }
+
+        .footer-note {
+            text-align: center;
+            margin-top: 3rem;
+            font-size: 0.85rem;
+            color: #62748c;
+            border-top: 1px solid #dce5ec;
+            padding-top: 2rem;
+        }
+
+        .phone-icon {
+            font-size: 1.2rem;
+            margin-right: 6px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- 主视觉区 -->
+    <div class="hero">
+        <div class="hero-badge">
+            <i class="fas fa-globe-americas"></i> 全球限定 · 仅限海外用户
+        </div>
+        <h1>注册 <span>XX网站</span> 会员<br>免费领取 苹果17</h1>
+        <p>🔥 前1000名注册用户，100%赢取全新 Apple iPhone 17 ！ 无门槛，立即参与，现货直邮。</p>
+        <div class="countdown" id="countdownBox">
+            <div class="countdown-item"><span class="countdown-number" id="days">00</span><div class="countdown-label">DAYS</div></div>
+            <div class="countdown-item"><span class="countdown-number" id="hours">00</span><div class="countdown-label">HRS</div></div>
+            <div class="countdown-item"><span class="countdown-number" id="minutes">00</span><div class="countdown-label">MINS</div></div>
+            <div class="countdown-item"><span class="countdown-number" id="seconds">00</span><div class="countdown-label">SECS</div></div>
+        </div>
+    </div>
+
+    <div class="grid-2col">
+        <!-- 左侧：注册表单 -->
+        <div class="card">
+            <h2><i class="fas fa-gift"></i> 立即注册抽奖</h2>
+            <div class="subhead">填写真实信息，苹果17等你拿！</div>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> 全名</label>
+                    <input type="text" id="fullname" placeholder="例如: Jason Williams" required>
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-envelope"></i> 电子邮箱</label>
+                    <input type="email" id="email" placeholder="your@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-phone-alt"></i> 手机号 (海外)</label>
+                    <input type="tel" id="phone" placeholder="+1 234 567 8900" required>
+                </div>
+                <button type="submit" class="btn"><i class="fas fa-arrow-right-to-bracket"></i> 注册并参与抽奖</button>
+                <div id="formFeedback"></div>
+            </form>
+            <div style="margin-top: 1rem; font-size: 0.8rem; background:#f9f3e3; border-radius: 2rem; padding: 0.6rem 1rem; text-align: center;">
+                <i class="fas fa-shield-alt"></i> 隐私安全保证 | 仅限活动使用
+            </div>
+        </div>
+
+        <!-- 右侧：评论板块 + 展示热门 -->
+        <div class="card">
+            <h2><i class="fas fa-comments"></i> 用户热议</h2>
+            <div class="subhead">已有 <span id="commentCount">0</span> 位幸运儿留言期待苹果17</div>
+            <div class="comment-section">
+                <div class="comment-list" id="commentListContainer">
+                    <!-- 动态评论会显示在此 -->
+                    <div class="no-comments" id="noCommentsMsg">✨ 还没有评论，成为第一个留言的人吧 ✨</div>
+                </div>
+                <hr>
+                <div>
+                    <div class="form-group" style="margin-bottom: 0.8rem;">
+                        <label><i class="fas fa-pen-fancy"></i> 留下您的评论</label>
+                        <div class="comment-input-group">
+                            <input type="text" id="commentNameInput" placeholder="昵称 / 用户名" maxlength="30">
+                            <input type="text" id="commentTextInput" placeholder="分享你对苹果17的期待..." maxlength="200">
+                            <button id="submitCommentBtn" class="btn" style="background:#2c5f8a; padding:0.8rem 1rem;">发表</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer-note">
+        <i class="fas fa-trophy"></i> 活动条款：仅限年满18岁海外地区用户。注册后系统自动参与抽奖，获奖者将在48h内邮件通知。<br>
+        &copy; 2025 XX Global 苹果17为活动赠品，最终解释权归主办方所有。
+    </div>
+</div>
+
+<script>
+    // ---------- 倒计时 (活动结束时间：7天后) ----------
+    function getTargetDate() {
+        let now = new Date();
+        // 设置结束时间为7天后的 23:59:59
+        let target = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 7, 23, 59, 59);
+        return target;
+    }
+
+    let countdownInterval;
+    function updateCountdown() {
+        const target = getTargetDate();
+        const now = new Date();
+        const diff = target - now;
+        if (diff <= 0) {
+            // 活动结束
+            document.getElementById('days').innerText = '00';
+            document.getElementById('hours').innerText = '00';
+            document.getElementById('minutes').innerText = '00';
+            document.getElementById('seconds').innerText = '00';
+            if (countdownInterval) clearInterval(countdownInterval);
+            return;
+        }
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff % (86400000)) / (3600000));
+        const minutes = Math.floor((diff % 3600000) / 60000);
+        const seconds = Math.floor((diff % 60000) / 1000);
+        document.getElementById('days').innerText = days < 10 ? '0' + days : days;
+        document.getElementById('hours').innerText = hours < 10 ? '0' + hours : hours;
+        document.getElementById('minutes').innerText = minutes < 10 ? '0' + minutes : minutes;
+        document.getElementById('seconds').innerText = seconds < 10 ? '0' + seconds : seconds;
+    }
+    countdownInterval = setInterval(updateCountdown, 1000);
+    updateCountdown();
+
+    // ---------- 评论系统 (使用 localStorage 持久存储) ----------
+    let commentsArray = [];
+
+    // 从 localStorage 加载评论
+    function loadCommentsFromStorage() {
+        const stored = localStorage.getItem('xx_website_comments');
+        if (stored) {
+            try {
+                commentsArray = JSON.parse(stored);
+            } catch(e) { commentsArray = []; }
+        }
+        if (!commentsArray || commentsArray.length === 0) {
+            // 添加几条海外风格示例评论，提升氛围
+            commentsArray = [
+                { name: "Chris_LA", text: "太棒了！注册就能参加苹果17抽奖？已注册，希望能中！", date: "2025-03-01 10:23" },
+                { name: "Emma.London", text: "从推特过来的，活动真实有效，我朋友上次中了iPad，这次我也来试试🍎17", date: "2025-03-02 14:17" },
+                { name: "Tokyo_fan", text: "期待苹果17的AI新功能！已经注册，坐等好消息", date: "2025-03-03 09:45" }
+            ];
+            saveCommentsToStorage();
+        }
+        renderComments();
+    }
+
+    function saveCommentsToStorage() {
+        localStorage.setItem('xx_website_comments', JSON.stringify(commentsArray));
+    }
+
+    function renderComments() {
+        const container = document.getElementById('commentListContainer');
+        const noMsgDiv = document.getElementById('noCommentsMsg');
+        const countSpan = document.getElementById('commentCount');
+        if (!container) return;
+        if (commentsArray.length === 0) {
+            if (noMsgDiv) noMsgDiv.style.display = 'block';
+            container.innerHTML = '<div class="no-comments" id="noCommentsMsg">✨ 还没有评论，成为第一个留言的人吧 ✨</div>';
+            countSpan.innerText = '0';
+            return;
+        }
+        // 隐藏无评论占位（如果有老元素被覆盖，重新构建）
+        container.innerHTML = '';
+        commentsArray.forEach(comment => {
+            const commentDiv = document.createElement('div');
+            commentDiv.className = 'single-comment';
+            commentDiv.innerHTML = `
+                <div class="comment-name"><i class="fas fa-user-astronaut"></i> ${escapeHtml(comment.name)}</div>
+                <div class="comment-text">${escapeHtml(comment.text)}</div>
+                <div class="comment-date"><i class="far fa-clock"></i> ${escapeHtml(comment.date)}</div>
+            `;
+            container.appendChild(commentDiv);
+        });
+        countSpan.innerText = commentsArray.length;
+    }
+
+    // 简单防XSS
+    function escapeHtml(str) {
+        if (!str) return '';
+        return str.replace(/[&<>]/g, function(m) {
+            if (m === '&') return '&amp;';
+            if (m === '<') return '&lt;';
+            if (m === '>') return '&gt;';
+            return m;
+        }).replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]/g, function(c) {
+            return c;
+        });
+    }
+
+    function addComment(name, text) {
+        if (!name.trim() || !text.trim()) {
+            alert("请填写昵称和评论内容~");
+            return false;
+        }
+        if (name.trim().length > 30) name = name.trim().substring(0,30);
+        if (text.trim().length > 200) text = text.trim().substring(0,200);
+        const now = new Date();
+        const formattedDate = `${now.getFullYear()}-${(now.getMonth()+1).toString().padStart(2,'0')}-${now.getDate().toString().padStart(2,'0')} ${now.getHours().toString().padStart(2,'0')}:${now.getMinutes().toString().padStart(2,'0')}`;
+        const newComment = {
+            name: name.trim(),
+            text: text.trim(),
+            date: formattedDate
+        };
+        commentsArray.unshift(newComment); // 最新的在上面
+        // 限制评论条数最多50条
+        if (commentsArray.length > 50) commentsArray.pop();
+        saveCommentsToStorage();
+        renderComments();
+        return true;
+    }
+
+    // 提交评论按钮事件
+    document.getElementById('submitCommentBtn').addEventListener('click', function() {
+        const nameInput = document.getElementById('commentNameInput');
+        const textInput = document.getElementById('commentTextInput');
+        if (addComment(nameInput.value, textInput.value)) {
+            nameInput.value = '';
+            textInput.value = '';
+            // 显示一个小反馈（可选）
+            const tempMsg = document.createElement('div');
+            tempMsg.innerText = '✓ 评论已发布！';
+            tempMsg.style.color = '#1e7b48';
+            tempMsg.style.fontSize = '0.8rem';
+            tempMsg.style.marginTop = '6px';
+            const parent = textInput.parentNode;
+            parent.appendChild(tempMsg);
+            setTimeout(() => tempMsg.remove(), 1800);
+        }
+    });
+
+    // 允许回车发表评论（针对第二个输入框）
+    const textInputField = document.getElementById('commentTextInput');
+    textInputField.addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') {
+            e.preventDefault();
+            document.getElementById('submitCommentBtn').click();
+        }
+    });
+
+    // ---------- 注册表单提交逻辑 (模拟海外注册 + 赠品弹窗反馈) ----------
+    const registerForm = document.getElementById('registerForm');
+    const feedbackDiv = document.getElementById('formFeedback');
+
+    registerForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const fullname = document.getElementById('fullname').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+
+        if (!fullname || !email || !phone) {
+            showFeedback('请完整填写所有注册字段！', 'error');
+            return;
+        }
+        // 简单邮箱格式验证
+        const emailPattern = /^[^\s@]+@([^\s@]+\.)+[^\s@]+$/;
+        if (!emailPattern.test(email)) {
+            showFeedback('请输入有效的邮箱地址 (例如 name@domain.com)', 'error');
+            return;
+        }
+        // 手机号简单检查: 至少5位数字/符号
+        if (phone.length < 6) {
+            showFeedback('手机号似乎过短，请填写正确的海外手机号', 'error');
+            return;
+        }
+
+        // 模拟注册请求（海外成功）
+        // 储存注册记录到 localStorage 以便标记已注册（简单防重复刷，不过只是前端演示）
+        let registeredUsers = localStorage.getItem('xx_registered_emails');
+        let emailList = registeredUsers ? JSON.parse(registeredUsers) : [];
+        if (emailList.includes(email)) {
+            showFeedback('该邮箱已参与过活动！每个邮箱仅限一次，但我们依然感谢支持 ❤️', 'error');
+            return;
+        }
+        // 添加邮箱并存储
+        emailList.push(email);
+        localStorage.setItem('xx_registered_emails', JSON.stringify(emailList));
+
+        // 模拟抽奖提示（苹果17中奖概率展示，实际是100%参与，后台抽奖说法）
+        // 为了真实体验，直接显示祝贺，并告知将会邮件联系
+        showFeedback(`🎉 恭喜 ${fullname} ！注册成功！您已自动进入「苹果17」抽奖池，获奖结果将在24-48h内发送至 ${email} ，请保持关注。`, 'success');
+        // 可选：清空表单部分字段，为了体验不清空姓名但可以清空敏感？但随用户喜好，不清空也可。
+        // 添加一条系统祝贺评论? 不加干预，保持用户自主评论。
+        // 额外滚动到顶部展示成功
+        setTimeout(() => {
+            document.querySelector('.hero').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 200);
+    });
+
+    function showFeedback(msg, type) {
+        feedbackDiv.innerHTML = '';
+        const msgDiv = document.createElement('div');
+        msgDiv.className = type === 'success' ? 'success-msg' : 'error-msg';
+        msgDiv.style.display = 'block';
+        msgDiv.innerHTML = `<i class="fas ${type === 'success' ? 'fa-check-circle' : 'fa-exclamation-triangle'}"></i> ${msg}`;
+        feedbackDiv.appendChild(msgDiv);
+        setTimeout(() => {
+            if (feedbackDiv.firstChild) feedbackDiv.removeChild(msgDiv);
+        }, 5000);
+    }
+
+    // 初始化评论
+    loadCommentsFromStorage();
+
+    // 额外的模拟数据：注册用户不能无限刷但无伤大雅，再加一点节日效果
+    // 控制台友好提示
+    console.log("✨ 苹果17海外活动页面已启动 — 注册+评论完全前端模拟，数据存储于本地。");
+</script>
+</body>
+</html>
